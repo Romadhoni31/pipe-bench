@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipe-bench"
+version = "0.1.0"
+description = "Lightweight CLI pipeline benchmark runner for Termux"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pipe-bench = "pipe_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

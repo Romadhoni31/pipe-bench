@@ -1,0 +1,9 @@
+[
+  {
+    "name": "sheet-lint-sample",
+    "cwd": "/data/data/com.termux/files/home/projects/sheet-lint",
+    "cmd": ["python", "-m", "sheet_lint.cli", "summary", "data/sample.csv"],
+    "env": {"PYTHONPATH": "src"},
+    "max_sec": 5.0
+  }
+]
